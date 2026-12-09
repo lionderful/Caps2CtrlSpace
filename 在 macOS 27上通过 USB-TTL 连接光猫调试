@@ -14,7 +14,9 @@
 
 • 驱动：需安装对应芯片（如 CH340/CP2102）的 macOS 驱动。
 
-1. 下载安装：前往 沁恒官网下载页 https://www.wch.cn/downloads/CH34XSER_MAC_ZIP.html 或 WCH 官方 GitHub 仓库 获取最新版驱动，将 CH34xVCPDriver.app 拖入「应用程序」文件夹并运行，点击 Install。
+1. 下载安装：前往 沁恒官网下载页 https://www.wch.cn/downloads/CH34XSER_MAC_ZIP.html 或 WCH 官方 GitHub 仓库 获取最新版驱动，
+	安装 CH34xVCPDriver.dmg 文件, 将 CH34xVCPDriver.app 拖入「应用程序」文件夹并运行，点击 Install。
+	
 	查看设备链接: When plug the USB-to-SERIAL device into the USB port, you can open "System
 	Report"HardwareUSB, the right side is "USB Device Tree" and you will find a device whose
 	"Vendor ID" is [0x1a86] if USB device is working properly.
