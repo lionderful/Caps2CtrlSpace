@@ -1,0 +1,9 @@
+
+1. 下载安装：前往 沁恒官网下载页 或 WCH 官方 GitHub 仓库 获取最新版驱动，将 CH34xVCPDriver.app 拖入「应用程序」文件夹并运行，点击 Install。
+2. 手动开启扩展权限：打开系统 设置 -> 通用 -> 登录项与扩展 -> 下滑找到 驱动程序扩展（Driver Extensions），点击旁边的 i 图标，手动开启 CH34xVCPDriver 开关并输入密码确认。
+3. 验证设备：重新插拔串口设备，打开终端运行 ls /dev/cu.*。如果列表中出现类似 /dev/cu.wchusbserial... 的端口，即表示驱动已成功加载
+4. 链接命令: screen /dev/tty.wchusbserial1130 115200
+5. 退出: 按 ctrl + a ，ctrl不放，再按 d 键暂时退出终端。
+6. 查看上次会话: screen -ls   # There is a screen on:\n	1995.ttys000.hepingdeMacBookPro1	(Detached)
+7. 再次进入会话: screen -r 1995 # -r就是指定会话 id
+8. 彻底退出: 按 ctrl + a ，ctrl 不放，再按 k 键干掉screen进程
